@@ -1,0 +1,17 @@
+{
+  "name": "orbit",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@angular/core": "19.2.14",
+    "@angular/common": "19.2.14",
+    "@angular/compiler": "19.2.14",
+    "@angular/platform-browser": "19.2.14",
+    "@angular/forms": "19.2.14",
+    "zone.js": "0.15.0",
+    "rxjs": "7.8.2",
+    "vite": "6.4.1"
+  }
+}
