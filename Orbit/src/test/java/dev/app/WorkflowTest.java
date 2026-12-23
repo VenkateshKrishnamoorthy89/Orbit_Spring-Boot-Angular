@@ -27,7 +27,7 @@ class WorkflowTest {
         item.title = "Updated";
         item.status = "Done";
         controller.update(id, item, () -> "alice");
-        assertEquals("Updated", controller.list(() -> "alice").getFirst().title);
+        assertEquals("Updated", controller.list(() -> "alice").get(0).title);
         controller.delete(id, () -> "alice");
         assertTrue(controller.list(() -> "alice").isEmpty());
     }
