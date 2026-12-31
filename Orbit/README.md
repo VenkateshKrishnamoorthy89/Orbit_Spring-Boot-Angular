@@ -68,7 +68,7 @@ Spring Boot serves the built frontend and JSON API on one origin. The browser us
 
 The standalone Angular component uses template-driven forms and derives visible cards from one task list. Categories are reusable text labels. The Vite build uses the Angular runtime compiler for simplicity, which increases the JS bundle. An Angular CLI ahead-of-time build would reduce that cost.
 
-Run `mvn test` for the in-memory integration test covering create, update, delete and cross-account access. GitHub Actions builds the Docker image on pushes and pull requests, including frontend compilation and Maven verification. For a GitHub portfolio, publish this directory as its own repository, keeping the screenshot and hidden workflow folder. Exclude generated files and personal data using the included .gitignore.
+Run `mvn test` for the in-memory integration test covering create, update, delete and cross-account access. GitHub Actions builds the Docker image on pushes and pull requests, including frontend compilation and Maven verification. The workflow is located at the repository root and builds this application directory. Exclude generated files and personal data using the included `.gitignore`.
 
 ## Hosting scope
 
